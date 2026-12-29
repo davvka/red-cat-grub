@@ -1,0 +1,20 @@
+desktop-image: "background.png"
+
++ boot_menu {
+    left = 5%
+    top = 65%
+    width = 45%
+    height = 30%
+
+    item_font = "JetBrainsMono Nerd Font Regular 18"
+    item_color = "#FFFFFF"
+
+    selected_item_font = "JetBrainsMono Nerd Font ExtraBold 18"
+    selected_item_color = "#D5D5D5"
+
+    item_height = 42
+    item_padding = 10
+    item_spacing = 6
+
+    scrollbar = false
+}
