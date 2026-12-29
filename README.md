@@ -24,8 +24,8 @@ Designed as a simple starting point for creating your own GRUB bootloader appear
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/qcold-grub-theme.git
-cd qcold-grub-theme
+git clone https://github.com/dvvka/red-cat-grub.git
+cd red-cat-grub
 ```
 
 ### 2. Install the theme
