@@ -6,10 +6,6 @@ A customizable GRUB bootloader theme for Linux.
 
 Designed as a simple starting point for creating your own GRUB bootloader appearance. Fork it, customize it, and make it yours.
 
-## Preview
-
-<!-- Add your GRUB screenshot here -->
-![GRUB Theme Preview](assets/preview.png)
 
 ## Features
 
